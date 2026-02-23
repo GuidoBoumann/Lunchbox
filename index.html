@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lunchbox - Restaurant Picker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Lunchbox</h1>
+      <p class="subtitle">Can't decide where to eat? Let us pick for you.</p>
+    </header>
+
+    <section class="picker-section" id="pickerSection">
+      <div class="result-display" id="resultDisplay">
+        <span class="result-text" id="resultText">Add restaurants below</span>
+      </div>
+      <button class="pick-btn" id="pickBtn" disabled>Pick a Restaurant</button>
+    </section>
+
+    <section class="add-section">
+      <form id="addForm">
+        <input
+          type="text"
+          id="restaurantInput"
+          placeholder="Enter restaurant name"
+          autocomplete="off"
+          maxlength="60"
+        >
+        <button type="submit" class="add-btn">Add</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Your Restaurants <span class="count" id="count">(0)</span></h2>
+      <ul id="restaurantList" class="restaurant-list"></ul>
+      <p class="empty-state" id="emptyState">No restaurants added yet.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
